@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { SplashScreen } from './components/SplashScreen';
 import { AuthScreen } from './components/AuthScreen';
 import { StartScreen } from './components/StartScreen';
@@ -83,6 +84,7 @@ export default function App() {
           onBack={() => setGameState(currentUser ? 'start' : 'auth')}
         />
       )}
+      <Analytics />
     </div>
   );
 }
